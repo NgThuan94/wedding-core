@@ -44,7 +44,9 @@ pnpm-lock.yaml
 .env*
 !.env.example
 
-
+node_modules
+.next
+.env
 # vercel
 .vercel
 
