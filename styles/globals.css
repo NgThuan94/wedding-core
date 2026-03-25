@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Default (romantic) */
+    --color-primary: 340 80% 70%;
+    --color-accent: 30 45% 63%;
+    --color-bg: 0 20% 98%;
+    --color-text: 0 0% 15%;
+    --font-heading: var(--font-playfair);
+    --font-body: var(--font-lora);
+    --radius-card: 12px;
+  }
+
+  [data-template='romantic'] {
+    --color-primary: 340 80% 70%;
+    --color-accent: 30 45% 63%;
+    --color-bg: 0 20% 98%;
+    --color-text: 0 0% 15%;
+    --font-heading: var(--font-playfair);
+    --font-body: var(--font-lora);
+    --radius-card: 12px;
+  }
+
+  [data-template='modern'] {
+    --color-primary: 0 0% 10%;
+    --color-accent: 355 78% 56%;
+    --color-bg: 0 0% 98%;
+    --color-text: 0 0% 10%;
+    --font-heading: var(--font-montserrat);
+    --font-body: var(--font-inter);
+    --radius-card: 2px;
+  }
+
+  [data-template='elegant'] {
+    --color-primary: 0 0% 17%;
+    --color-accent: 46 52% 54%;
+    --color-bg: 40 20% 97%;
+    --color-text: 0 0% 15%;
+    --font-heading: var(--font-cormorant);
+    --font-body: var(--font-inter);
+    --radius-card: 0px;
+  }
+}

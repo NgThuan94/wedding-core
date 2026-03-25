@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(wc -l /c/Users/thuan/projects/wedding-core/docs/*.md /c/Users/thuan/projects/wedding-core/README.md)",
+      "Bash(ls:*)",
+      "Bash(cat:*)"
+    ]
+  }
+}

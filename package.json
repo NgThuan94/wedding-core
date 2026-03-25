@@ -1,0 +1,42 @@
+{
+  "name": "wedding-core",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "next": "14.2.35",
+    "react": "^18",
+    "react-dom": "^18",
+    "framer-motion": "^11",
+    "react-hook-form": "^7",
+    "@hookform/resolvers": "^3",
+    "zod": "^3",
+    "clsx": "^2",
+    "tailwind-merge": "^2",
+    "class-variance-authority": "^0.7",
+    "lucide-react": "^0.446",
+    "@radix-ui/react-dialog": "^1",
+    "@radix-ui/react-label": "^2",
+    "@radix-ui/react-slot": "^1"
+  },
+  "devDependencies": {
+    "typescript": "^5",
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "tailwindcss": "^3",
+    "tailwindcss-animate": "^1",
+    "postcss": "^8",
+    "autoprefixer": "^10",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.35",
+    "eslint-config-prettier": "^9",
+    "prettier": "^3"
+  }
+}
